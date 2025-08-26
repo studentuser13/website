@@ -1,0 +1,35 @@
+html {
+	font-size: 10px;
+	font-family: "Sixtyfour";
+	background-color: #C8C8C8;
+}
+
+h1 {
+	font-size: 60px;
+	text-align: center;
+	margin: 0;
+	padding: 20px 0;
+	color: #c8c8c8;
+	text-shadow: -0.06em 0 red, 0.06em 0 cyan;	
+}
+
+p,
+li {
+	font-size: 16px;
+	line-height: 2;
+	letter-spacing: 1px;
+}
+
+body {
+	width: 1400px;
+	margin: 0 auto;
+	background-color: #aaaaaa;
+	padding: 0 20px 20px 20px;
+	border: 5px solid black;
+}
+
+img {
+	display: block;
+	margin: 0 auto;
+	width: 1000px;
+}
